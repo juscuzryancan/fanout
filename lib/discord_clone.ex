@@ -36,12 +36,14 @@ defmodule DiscordClone do
     Map.put(curr, first, Map.get(curr, first, 0) + 1)
   end
 
-  def counter() do
-
-  end
-
-  def counter() do
-
+  def counter(n) do
+    receive do
+      {:get, from} ->
+        send(from, {:count, n})
+        counter(n)
+      :inc ->
+        counter(n + 1)
+    end
   end
 
 end
