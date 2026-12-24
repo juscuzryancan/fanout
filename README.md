@@ -1,4 +1,4 @@
-# DiscordClone
+# Fanout
 
 **TODO: Add description**
 
