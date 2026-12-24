@@ -1,4 +1,4 @@
-defmodule DiscordClone.Application do
+defmodule Fanout.Application do
   # See https://hexdocs.pm/elixir/Application.html
   # for more information on OTP Applications
   @moduledoc false
@@ -8,13 +8,13 @@ defmodule DiscordClone.Application do
   @impl true
   def start(_type, _args) do
     children = [
-      # Starts a worker by calling: DiscordClone.Worker.start_link(arg)
-      # {DiscordClone.Worker, arg}
+      # Starts a worker by calling: Fanout.Worker.start_link(arg)
+      # {Fanout.Worker, arg}
     ]
 
     # See https://hexdocs.pm/elixir/Supervisor.html
     # for other strategies and supported options
-    opts = [strategy: :one_for_one, name: DiscordClone.Supervisor]
+    opts = [strategy: :one_for_one, name: Fanout.Supervisor]
     Supervisor.start_link(children, opts)
   end
 end

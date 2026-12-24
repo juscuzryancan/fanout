@@ -1,9 +1,9 @@
-defmodule DiscordClone.MixProject do
+defmodule Fanout.MixProject do
   use Mix.Project
 
   def project do
     [
-      app: :discord_clone,
+      app: :fanout,
       version: "0.1.0",
       elixir: "~> 1.20",
       start_permanent: Mix.env() == :prod,
@@ -15,7 +15,7 @@ defmodule DiscordClone.MixProject do
   def application do
     [
       extra_applications: [:logger],
-      mod: {DiscordClone.Application, []}
+      mod: {Fanout.Application, []}
     ]
   end
 

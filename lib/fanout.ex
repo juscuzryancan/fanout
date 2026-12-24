@@ -1,6 +1,6 @@
-defmodule DiscordClone do
+defmodule Fanout do
   @moduledoc """
-  Documentation for `DiscordClone`.
+  Documentation for `Fanout`.
   """
 
   @doc """
@@ -8,7 +8,7 @@ defmodule DiscordClone do
 
   ## Examples
 
-      iex> DiscordClone.hello()
+      iex> Fanout.hello()
       :world
 
   """
